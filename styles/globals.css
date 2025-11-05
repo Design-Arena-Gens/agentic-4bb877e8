@@ -1,0 +1,18 @@
+html, body, #__next { height: 100%; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: #0b1020; color: #e9edf1; }
+button { cursor: pointer; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.card { background: #121735; border: 1px solid #243; border-radius: 12px; padding: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); }
+.header { display:flex; align-items:center; justify-content:space-between; gap: 16px; margin-bottom: 16px; }
+.badge { background:#1b224a; color:#92b0ff; padding:4px 10px; border-radius: 999px; font-size: 12px; border: 1px solid #2a3b7a; }
+.controls { display:flex; gap: 12px; flex-wrap:wrap; }
+.primary { background: linear-gradient(135deg, #5b8cff, #8c54ff); border: none; color: white; padding: 10px 14px; border-radius: 8px; font-weight: 600; }
+.secondary { background: #18204a; border: 1px solid #2a3b7a; color: #c9d4ff; padding: 10px 14px; border-radius: 8px; font-weight: 600; }
+.canvasWrap { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; }
+.canvasCol { flex:1 1 360px; min-width: 320px; }
+.label { font-size: 12px; color:#a8b3d1; margin: 8px 0 6px; }
+.statRow { display:flex; gap: 16px; font-size: 12px; color:#a8b3d1; }
+.stat { background:#0f1430; border: 1px solid #1f2a57; padding: 6px 10px; border-radius: 6px; }
+.footer { opacity:0.7; font-size:12px; margin-top: 14px; }
+.link { color:#9dc0ff; text-decoration: underline; }
+.small { font-size:12px; opacity:0.85; }
